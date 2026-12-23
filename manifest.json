@@ -1,0 +1,9 @@
+{
+  "type": "preload-native",
+  "name": "StructureExportUnlock",
+  "author": "yuuwa914",
+  "description": "Enables structure block Export on Android by opening the 'platform supports export' check. 1.26.60.4 - 1.26.71.01 (by signature); leaves the game untouched otherwise.",
+  "version": "1.0.0",
+  "entry": "libStructureExportUnlock.so",
+  "minecraft_versions": []
+}
